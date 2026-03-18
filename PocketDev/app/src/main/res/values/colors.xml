@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================ -->
+    <!-- BRAND COLORS - GitHub Dark Theme Inspired -->
+    <!-- ============================================ -->
+
+    <!-- Primary Brand Colors -->
+    <color name="brand_primary">#FF7B61</color>
+    <color name="brand_secondary">#238636</color>
+    <color name="brand_accent">#A371F7</color>
+    <color name="brand_success">#238636</color>
+    <color name="brand_warning">#D29922</color>
+    <color name="brand_error">#F85149</color>
+    <color name="brand_info">#58A6FF</color>
+
+    <!-- ============================================ -->
+    <!-- BACKGROUND COLORS -->
+    <!-- ============================================ -->
+
+    <color name="bg_primary">#0D1117</color>
+    <color name="bg_secondary">#161B22</color>
+    <color name="bg_tertiary">#21262D</color>
+    <color name="bg_canvas">#0D1117</color>
+
+    <!-- ============================================ -->
+    <!-- SURFACE COLORS -->
+    <!-- ============================================ -->
+
+    <color name="surface_primary">#161B22</color>
+    <color name="surface_secondary">#21262D</color>
+    <color name="surface_tertiary">#30363D</color>
+
+    <!-- ============================================ -->
+    <!-- BORDER COLORS -->
+    <!-- ============================================ -->
+
+    <color name="border_primary">#30363D</color>
+    <color name="border_secondary">#21262D</color>
+    <color name="border_tertiary">#6E7681</color>
+    <color name="border_accent">#388BFD</color>
+
+    <!-- ============================================ -->
+    <!-- TEXT COLORS -->
+    <!-- ============================================ -->
+
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_tertiary">#6E7681</color>
+    <color name="text_link">#58A6FF</color>
+    <color name="text_placeholder">#484F58</color>
+
+    <!-- ============================================ -->
+    <!-- SYNTAX HIGHLIGHTING COLORS - VS Code Dark+ -->
+    <!-- ============================================ -->
+
+    <color name="syntax_keyword">#C586C0</color>
+    <color name="syntax_string">#CE9178</color>
+    <color name="syntax_comment">#6A9955</color>
+    <color name="syntax_number">#B5CEA8</color>
+    <color name="syntax_function">#DCDCAA</color>
+    <color name="syntax_type">#4EC9B0</color>
+    <color name="syntax_operator">#D4D4D4</color>
+    <color name="syntax_default">#D4D4D4</color>
+    <color name="syntax_variable">#9CDCFE</color>
+    <color name="syntax_tag">#569CD6</color>
+    <color name="syntax_attribute">#9CDCFE</color>
+    <color name="syntax_preprocessor">#C586C0</color>
+
+    <!-- ============================================ -->
+    <!-- TERMINAL COLORS -->
+    <!-- ============================================ -->
+
+    <color name="terminal_bg">#0D1117</color>
+    <color name="terminal_output">#F0F6FC</color>
+    <color name="terminal_error">#F85149</color>
+    <color name="terminal_success">#7EE787</color>
+    <color name="terminal_warning">#D29922</color>
+    <color name="terminal_info">#58A6FF</color>
+    <color name="terminal_prompt">#58A6FF</color>
+
+    <!-- ============================================ -->
+    <!-- CURSOR COLORS -->
+    <!-- ============================================ -->
+
+    <color name="cursor_primary">#F0F6FC</color>
+    <color name="cursor_secondary">#58A6FF</color>
+    <color name="cursor_selection">#26448AFC</color>
+
+    <!-- ============================================ -->
+    <!-- DIFF VIEWER COLORS -->
+    <!-- ============================================ -->
+
+    <color name="diff_addition_bg">#1A238636</color>
+    <color name="diff_addition_line">#238636</color>
+    <color name="diff_deletion_bg">#1AF85149</color>
+    <color name="diff_deletion_line">#F85149</color>
+
+    <!-- ============================================ -->
+    <!-- LANGUAGE BADGE COLORS -->
+    <!-- ============================================ -->
+
+    <color name="lang_python">#3572A5</color>
+    <color name="lang_javascript">#F7DF1E</color>
+    <color name="lang_html">#E34C26</color>
+    <color name="lang_css">#563D7C</color>
+    <color name="lang_java">#B07219</color>
+    <color name="lang_cpp">#F34B7D</color>
+    <color name="lang_kotlin">#7F52FF</color>
+    <color name="lang_json">#292929</color>
+
+    <!-- ============================================ -->
+    <!-- BUTTON COLORS -->
+    <!-- ============================================ -->
+
+    <color name="button_primary_bg">#238636</color>
+    <color name="button_primary_hover">#2EA043</color>
+    <color name="button_secondary_bg">#21262D</color>
+    <color name="button_secondary_hover">#30363D</color>
+    <color name="button_danger_bg">#DA3633</color>
+    <color name="button_danger_hover">#F85149</color>
+
+    <!-- Legacy compatibility -->
+    <color name="primary">#FF7B61</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#21262D</color>
+    <color name="on_primary_container">#F0F6FC</color>
+    <color name="secondary">#238636</color>
+    <color name="background">#0D1117</color>
+    <color name="surface">#161B22</color>
+    <color name="on_surface">#F0F6FC</color>
+    <color name="on_primary_dark">#FFFFFF</color>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pocket Dev - GitHub Dark Theme -->
+    <style name="Theme.PocketDev" parent="android:Theme.Material.NoActionBar">
+        <!-- Brand colors -->
+        <item name="android:colorPrimary">@color/brand_primary</item>
+        <item name="android:colorPrimaryDark">@color/bg_primary</item>
+        <item name="android:colorAccent">@color/brand_accent</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/bg_primary</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorTertiary">@color/text_tertiary</item>
+
+        <!-- Enable edge-to-edge -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.PocketDev.Splash" parent="Theme.PocketDev">
+        <item name="android:windowBackground">@color/bg_primary</item>
+    </style>
+</resources>
